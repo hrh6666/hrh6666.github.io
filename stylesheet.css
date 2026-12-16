@@ -752,4 +752,9 @@ span.highlight {
     min-width: 0;
     flex-basis: 100%;
   }
+
+  .talk-place {
+    flex: 1;
+    min-width: 0;
+  }
 }
